@@ -35,6 +35,15 @@
     </div>
 </div>
 
+<h3>Chat variables</h3>
+<div class="form-section">
+    <label for="chatVars">Paste variables (JSON or key: value per line):</label>
+    <textarea id="chatVars" rows="6" placeholder="firmName: M/s Shree Karni Traders\naddress: C-171, ...\nrefNo: NWR/S&C/HQ/444...\ndate: 21.11.2025\nsubject: Demand of Arbitration\nbody: Your multi-line body here"></textarea>
+    <div class="actions">
+        <button type="button" onclick="applyChatVars()">Apply Variables</button>
+    </div>
+</div>
+
 <h3>Preview</h3>
 <div class="preview">
     <pre id="letterPreview"></pre>
